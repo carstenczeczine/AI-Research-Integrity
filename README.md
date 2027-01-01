@@ -12,6 +12,7 @@ This collaborative project aims to improve the reliability of AI-assisted resear
 
 - [Research guidelines and agent instructions](AGENTS.md) — the project's core principles for AI-assisted research and evidence evaluation.
 - [Source quality registry](registry/README.md) — the evidence requirements, classifications and record format for documented source assessments.
+- [External resources](resources/README.md) — directories, databases and evaluation guides.
 - [Reusable research prompt](prompts/research-integrity.md) — instructions to incorporate into AI assistants and research workflows.
 - [Contributing](CONTRIBUTING.md) — how to propose new evidence, corrections and improvements.
 
@@ -19,7 +20,7 @@ This collaborative project aims to improve the reliability of AI-assisted resear
 
 Read the research guidelines, adapt the reusable prompt to your preferred AI system, and consult the registry when a relevant source warrants scrutiny. Ask your AI to verify current evidence independently; the repository is not an automatic search filter, and not every AI system automatically reads AGENTS.md.
 
-These are proposed practical safeguards, not scientifically validated guarantees. They are intended to evolve as research, tools and evidence change. The registry is initially empty: individual case assessments will be added only with documented evidence.
+These are proposed practical safeguards, not scientifically validated guarantees. They are intended to evolve as research, tools and evidence change. The registry contains scoped case assessments supported by documented evidence.
 
 ## License
 
