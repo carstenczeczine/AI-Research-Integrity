@@ -2,7 +2,14 @@
 
 This registry is a starting point for targeted verification, not a definitive blacklist or a ranking of scientific credibility. It records scoped, evidence-based assessments of journals, publishers and related publication entities. Assessments are time-bound and can be revised.
 
-No individual assessments have been added yet.
+## Current assessments
+
+- [International Journal of Multidisciplinary Research and Development](ijmrd.md) — documented incident.
+- [World Scientific News](world-scientific-news.md) — documented incident.
+- [International Journal of Multidisciplinary and Current Research](ijmcr.md) — documented incident.
+- [LangLit](langlit.md) — review required; listing confirmed, complete issue pending.
+
+See also [external resources](../resources/README.md).
 
 ## Assessment categories
 
